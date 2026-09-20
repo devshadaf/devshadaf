@@ -73,7 +73,7 @@
 <br />
 <div>
   <img align="center" src="https://github-readme-stats-matin.vercel.app/api/top-langs/?username=devshadaf&hide_border=true&layout=compact&theme=dark" alt="devshadaf github readme top-langs" width="43%" />
-  <img align="center" src="https://github-readme-activity-graph.vercel.app/graph?username=devshadaf&hide_border=true&theme=one-dark" alt="devshadaf github readme activity graph" width="56%" />
+  <img align="center" src="https://github-readme-activity-graphkayan.vercel.app/graph?username=devshadaf&bg_color=36393f&color=d8dee9&line=fb8c00&point=ffffff&area_color=fb8c00&area=true&hide_border=true" alt="devshadaf github readme activity graph" width="56%" />
 </div>
 
 ###

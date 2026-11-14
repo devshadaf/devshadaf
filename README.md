@@ -86,7 +86,7 @@
 ###
 
 
-<h2 align="left"> <img src="https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif" width="70" /> 🤝 Connect with me  </h2>
+<h2 align="left"> <img src="https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif" width="70" /> Connect with me  </h2>
 <div align="center">
 	  <a href="https://www.facebook.com/devshadaf/" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/facebook/default.svg"  width="35" alt="facebook logo"  />

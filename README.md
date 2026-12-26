@@ -78,7 +78,7 @@
 </div>
 <br />
 <div>
-	<img align="center" src="https://github-readme-activity-graphkayan.vercel.app/graph?username=devshadaf&bg_color=151515&color=d8dee9&line=D58F24&point=ffffff&area_color=fb8c00&area=true&hide_border=true" alt="devshadaf github readme activity graph" />
+	<img align="center" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=devshadaf&bg_color=151515&line=fb8c00&color=ffffff&area_color=ffffff&area=true&hide_border=true&days=30&height=400&radius=1&hide_title=true" alt="devshadaf github readme activity graph" />
 </div>
 
 
